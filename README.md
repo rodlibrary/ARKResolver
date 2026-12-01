@@ -1,4 +1,4 @@
-# Resolver
+# ARK Resolver
 
 The ARK resolver data for Rod Library, University of Northern Iowa (NAAN `32498`). Apache reads [`resolve.csv`](resolve.csv) to send each Archival Resource Key (ARK) to its current location.
 
